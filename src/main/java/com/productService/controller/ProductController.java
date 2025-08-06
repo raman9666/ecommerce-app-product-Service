@@ -27,7 +27,7 @@ import com.productService.service.ProductService;
 import jakarta.websocket.server.PathParam;
 
 @RestController
-@RequestMapping("/product")
+@RequestMapping("/products")
 public class ProductController {
 
 	@Autowired
